@@ -1,0 +1,455 @@
+{
+ "mouse": "Robbins",
+ "n_units": 2296,
+ "minutes": 37.09612508878377,
+ "n_spikes": 44749657,
+ "avalanches": {
+  "mean_isi": {
+   "bin_ms": 0.049738203693164174,
+   "n_avalanches": 10226999,
+   "max_size": 234,
+   "max_dur": 83,
+   "size_range": [
+    6.0,
+    null
+   ],
+   "dur_range": [
+    3.0,
+    null
+   ],
+   "dcc": 0.1844543651491536,
+   "tau": 2.9184814453124996,
+   "alpha": 2.8239990234374996,
+   "third": 1.1352058190629495,
+   "size_decades": 1.591064607026499,
+   "dur_decades": 1.4419568376564116,
+   "dcc_xmin_grid": [
+    [
+     0.06368337213773367,
+     0.2838774406615534,
+     0.4138662824659569
+    ],
+    [
+     0.4157078187028904,
+     0.1844543651491536,
+     0.09965570936942347
+    ],
+    [
+     0.44483595143972543,
+     0.22320630734419922,
+     0.14214689680658998
+    ]
+   ],
+   "gamma": 0.128,
+   "collapse_third": 1.1278969018375946,
+   "dcc_collapse": 0.17724854608620422,
+   "gamma_vs_third": 0.0001030981624053906,
+   "collapse_error": 0.0036926026568211727,
+   "collapse_durations": [
+    3,
+    46
+   ],
+   "gamma_by_min_dur": {
+    "3": 0.128,
+    "5": 0.133,
+    "8": 0.132,
+    "12": 0.124
+   },
+   "warnings": [
+    "Initial guess is not within the specified bounds",
+    "Standard error for the MLE should be accessed using the 'standard_err' property. Accessing via 'sigm"
+   ]
+  },
+  "1ms": {
+   "bin_ms": 1.0,
+   "n_avalanches": 330481,
+   "max_size": 12241,
+   "max_dur": 768,
+   "size_range": [
+    11.0,
+    null
+   ],
+   "dur_range": [
+    3.0,
+    null
+   ],
+   "dcc": 0.0843654144671806,
+   "tau": 2.058531571220467,
+   "alpha": 2.351861237335693,
+   "third": 1.192744568919543,
+   "size_decades": 3.0464242127773042,
+   "dur_decades": 2.4082399653118496,
+   "dcc_xmin_grid": [
+    [
+     0.1258677495555125,
+     0.2219931439931664,
+     0.22788421204473752
+    ],
+    [
+     0.0027497475263347226,
+     0.0843654144671806,
+     0.0906193274105056
+    ],
+    [
+     0.010435557200728418,
+     0.07614117935877585,
+     0.08241677486351429
+    ]
+   ],
+   "gamma": 0.28300000000000003,
+   "collapse_third": 1.280197304194621,
+   "dcc_collapse": 0.005890016613276261,
+   "gamma_vs_third": 0.002802695805378952,
+   "collapse_error": 0.008110166743295764,
+   "collapse_durations": [
+    3,
+    150
+   ],
+   "gamma_by_min_dur": {
+    "3": 0.28300000000000003,
+    "5": 0.278,
+    "8": 0.269,
+    "12": 0.259
+   },
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "No valid fits found for distribution lognormal.",
+    "Standard error for the MLE should be accessed using the 'standard_err' property. Accessing via 'sigm"
+   ],
+   "threshold": 19
+  },
+  "2ms": {
+   "bin_ms": 2.0,
+   "n_avalanches": 135327,
+   "max_size": 119438,
+   "max_dur": 4109,
+   "size_range": [
+    24.0,
+    null
+   ],
+   "dur_range": [
+    4.0,
+    null
+   ],
+   "dcc": 0.10774551134669519,
+   "tau": 1.9699436737822336,
+   "alpha": 2.2565329834494334,
+   "third": 1.1877245426510417,
+   "size_decades": 3.69693128076628,
+   "dur_decades": 3.011676149933909,
+   "dcc_xmin_grid": [
+    [
+     0.05220697262825058,
+     0.1731397222901523,
+     0.24145901246577361
+    ],
+    [
+     0.007707282055469777,
+     0.10774551134669519,
+     0.17333008468365474
+    ],
+    [
+     0.024707078830279894,
+     0.08919085682989802,
+     0.1539994941105831
+    ]
+   ],
+   "gamma": 0.35500000000000004,
+   "collapse_third": 1.3546418241674587,
+   "dcc_collapse": 0.059529946002263134,
+   "gamma_vs_third": 0.0003581758325413298,
+   "collapse_error": 0.004891068883204509,
+   "collapse_durations": [
+    3,
+    79
+   ],
+   "gamma_by_min_dur": {
+    "3": 0.35500000000000004,
+    "5": 0.36100000000000004,
+    "8": 0.36300000000000004,
+    "12": 0.36800000000000005
+   },
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution exponential; consi",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Standard error for the MLE should be accessed using the 'standard_err' property. Accessing via 'sigm"
+   ],
+   "threshold": 38
+  },
+  "5ms": {
+   "bin_ms": 5.0,
+   "n_avalanches": 40805,
+   "max_size": 391893,
+   "max_dur": 5924,
+   "size_range": [
+    195.0,
+    null
+   ],
+   "dur_range": [
+    8.0,
+    null
+   ],
+   "dcc": 0.13890979676349713,
+   "tau": 2.0373119206216193,
+   "alpha": 2.388682785619338,
+   "third": 1.1998223222958848,
+   "size_decades": 3.3031328948088126,
+   "dur_decades": 2.8695250628572273,
+   "dcc_xmin_grid": [
+    [
+     0.018584698058656146,
+     0.2680904983085579,
+     0.311349907824352
+    ],
+    [
+     0.08985858339780317,
+     0.13890979676349713,
+     0.17992636687265118
+    ],
+    [
+     0.08826867944483197,
+     0.1408037352839444,
+     0.18185318801330874
+    ]
+   ],
+   "gamma": 0.36000000000000004,
+   "collapse_third": 1.377527324552451,
+   "dcc_collapse": 0.021267880940618156,
+   "gamma_vs_third": 0.01752732455245104,
+   "collapse_error": 0.0071171766863181015,
+   "collapse_durations": [
+    3,
+    57
+   ],
+   "gamma_by_min_dur": {
+    "3": 0.36000000000000004,
+    "5": 0.3380000000000001,
+    "8": 0.31500000000000006,
+    "12": 0.29600000000000004
+   },
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution exponential; consi",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "No valid fits found for distribution lognormal.",
+    "Standard error for the MLE should be accessed using the 'standard_err' property. Accessing via 'sigm",
+    "invalid value encountered in divide"
+   ],
+   "threshold": 95
+  },
+  "10ms": {
+   "bin_ms": 10.0,
+   "n_avalanches": 17767,
+   "max_size": 391169,
+   "max_dur": 3017,
+   "size_range": [
+    383.0,
+    null
+   ],
+   "dur_range": [
+    6.0,
+    null
+   ],
+   "dcc": 0.09016433800171364,
+   "tau": 2.009324833931175,
+   "alpha": 2.337193577044524,
+   "third": 1.2346753291610837,
+   "size_decades": 3.0091656558320152,
+   "dur_decades": 2.7014240597913446,
+   "dcc_xmin_grid": [
+    [
+     0.07016934519893092,
+     0.17292577526818853,
+     0.14177108637417413
+    ],
+    [
+     0.13928871895757688,
+     0.09016433800171364,
+     0.061477827634841775
+    ],
+    [
+     0.13676515981124093,
+     0.09318597102036619,
+     0.06440934706944024
+    ]
+   ],
+   "gamma": 0.34600000000000003,
+   "collapse_third": 1.381754353761833,
+   "dcc_collapse": 0.021160332837202755,
+   "gamma_vs_third": 0.03575435376183306,
+   "collapse_error": 0.00590464336888629,
+   "collapse_durations": [
+    3,
+    42
+   ],
+   "gamma_by_min_dur": {
+    "3": 0.34600000000000003,
+    "5": 0.32500000000000007,
+    "8": 0.28800000000000003,
+    "12": 0.29700000000000004
+   },
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution exponential; consi",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "No valid fits found for distribution lognormal.",
+    "Standard error for the MLE should be accessed using the 'standard_err' property. Accessing via 'sigm",
+    "invalid value encountered in divide"
+   ],
+   "threshold": 191
+  }
+ },
+ "dispersion": {
+  "0": {
+   "n_units": 299,
+   "0.5": {
+    "lambda_max": 0.9679614045294713,
+    "norm_var": 0.15828690527495817
+   },
+   "1": {
+    "lambda_max": 0.9755042966282986,
+    "norm_var": 0.2064063299066333
+   },
+   "2": {
+    "lambda_max": 0.9804073375807609,
+    "norm_var": 0.25752823098885375
+   },
+   "5": {
+    "lambda_max": 0.984533198286587,
+    "norm_var": 0.3256390155284334
+   }
+  },
+  "1": {
+   "n_units": 136,
+   "0.5": {
+    "lambda_max": 0.9706968526525694,
+    "norm_var": 0.17287832977794396
+   },
+   "1": {
+    "lambda_max": 0.975741405260047,
+    "norm_var": 0.2084034303706769
+   },
+   "2": {
+    "lambda_max": 0.9793560764527157,
+    "norm_var": 0.2445237010895673
+   },
+   "5": {
+    "lambda_max": 0.9834007786367874,
+    "norm_var": 0.3035752117045953
+   }
+  },
+  "2": {
+   "n_units": 208,
+   "0.5": {
+    "lambda_max": 0.9794575509524323,
+    "norm_var": 0.24572098337158613
+   },
+   "1": {
+    "lambda_max": 0.9823143584634633,
+    "norm_var": 0.2850621757430996
+   },
+   "2": {
+    "lambda_max": 0.9843192724719,
+    "norm_var": 0.3212268965523925
+   },
+   "5": {
+    "lambda_max": 0.986432115477719,
+    "norm_var": 0.3708995802144549
+   }
+  },
+  "3": {
+   "n_units": 421,
+   "0.5": {
+    "lambda_max": 0.9777160542611442,
+    "norm_var": 0.22668448552196754
+   },
+   "1": {
+    "lambda_max": 0.9823063365095436,
+    "norm_var": 0.2849339296393544
+   },
+   "2": {
+    "lambda_max": 0.9853812154427894,
+    "norm_var": 0.3443989566975014
+   },
+   "5": {
+    "lambda_max": 0.9882316956438092,
+    "norm_var": 0.42726783573764143
+   }
+  },
+  "4": {
+   "n_units": 276,
+   "0.5": {
+    "lambda_max": 0.9860166370765808,
+    "norm_var": 0.3599464968539956
+   },
+   "1": {
+    "lambda_max": 0.9879136391801536,
+    "norm_var": 0.41608450256020935
+   },
+   "2": {
+    "lambda_max": 0.9893690681980285,
+    "norm_var": 0.4727332620946825
+   },
+   "5": {
+    "lambda_max": 0.9906450022015795,
+    "norm_var": 0.5368922975706804
+   }
+  },
+  "5": {
+   "n_units": 219,
+   "0.5": {
+    "lambda_max": 0.9819438766020219,
+    "norm_var": 0.2792581553752322
+   },
+   "1": {
+    "lambda_max": 0.9828389079245073,
+    "norm_var": 0.2937081985480584
+   },
+   "2": {
+    "lambda_max": 0.9837800723403065,
+    "norm_var": 0.31062229567935046
+   },
+   "5": {
+    "lambda_max": 0.9853059413864393,
+    "norm_var": 0.34264619628462617
+   }
+  },
+  "6": {
+   "n_units": 321,
+   "0.5": {
+    "lambda_max": 0.971407889362871,
+    "norm_var": 0.1771276146918055
+   },
+   "1": {
+    "lambda_max": 0.9777743670255299,
+    "norm_var": 0.2272736729716595
+   },
+   "2": {
+    "lambda_max": 0.9818994585776438,
+    "norm_var": 0.2785782382599663
+   },
+   "5": {
+    "lambda_max": 0.9852741017706391,
+    "norm_var": 0.34191019988603283
+   }
+  },
+  "7": {
+   "n_units": 292,
+   "0.5": {
+    "lambda_max": 0.9725558901081456,
+    "norm_var": 0.18445236434616596
+   },
+   "1": {
+    "lambda_max": 0.9777464231728494,
+    "norm_var": 0.22699094556142088
+   },
+   "2": {
+    "lambda_max": 0.9812321205051744,
+    "norm_var": 0.2687503229120241
+   },
+   "5": {
+    "lambda_max": 0.9842433822832525,
+    "norm_var": 0.31969047452117805
+   }
+  }
+ },
+ "seconds": 1268.7148830890656
+}

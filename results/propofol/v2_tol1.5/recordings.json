@@ -1,0 +1,965 @@
+{
+ "n_avalanches_per_estimate": 2154,
+ "recordings": {
+  "02-2010-anest 20100210 135.003": {
+   "dcc": 4.120428266770063,
+   "dcc_signed": 4.120428266770063,
+   "tau": 1.3030636468349983,
+   "alpha": 2.667004394531249,
+   "third": 1.4024814936815597,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "02-2010-anest 20100210 135.006": {
+   "dcc": 4.555651203389307,
+   "dcc_signed": 4.555651203389307,
+   "tau": 1.2994554000167073,
+   "alpha": 2.7178710937499995,
+   "third": 1.1826229330464848,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "02-2010-anest 20100210 135.014": {
+   "dcc": 4.53116415872339,
+   "dcc_signed": 4.53116415872339,
+   "tau": 1.2868094835196215,
+   "alpha": 2.6863037109374996,
+   "third": 1.3444120438866582,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "02-2010-anest- 20100210 16.003": {
+   "dcc": 4.602267701414057,
+   "dcc_signed": 4.602267701414057,
+   "tau": 1.2828703411668219,
+   "alpha": 2.639868164062499,
+   "third": 1.2065177468287518,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.003": {
+   "dcc": 2.593825313275706,
+   "dcc_signed": 2.593825313275706,
+   "tau": 1.3809790407605327,
+   "alpha": 2.4422973632812486,
+   "third": 1.196669090107403,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.008": {
+   "dcc": 2.3064111628246096,
+   "dcc_signed": 2.3064111628246096,
+   "tau": 1.3643142053421207,
+   "alpha": 2.2841674804687484,
+   "third": 1.2153300577892758,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.021": {
+   "dcc": 2.268101226489621,
+   "dcc_signed": 2.268101226489621,
+   "tau": 1.4122757517167317,
+   "alpha": 2.4297729492187488,
+   "third": 1.2073929274867845,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.026": {
+   "dcc": 1.924899182755862,
+   "dcc_signed": 1.924899182755862,
+   "tau": 1.4521094936334733,
+   "alpha": 2.4660278320312488,
+   "third": 1.3190569583116902,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.004": {
+   "dcc": 4.33020282437423,
+   "dcc_signed": 4.33020282437423,
+   "tau": 1.2963496106422685,
+   "alpha": 2.6860107421874995,
+   "third": 1.3490156769313424,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.009": {
+   "dcc": 4.94092514851139,
+   "dcc_signed": 4.94092514851139,
+   "tau": 1.2815778465777028,
+   "alpha": 2.754089355468749,
+   "third": 1.2787748411653874,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.022": {
+   "dcc": 6.478110012340579,
+   "dcc_signed": 6.478110012340579,
+   "tau": 1.2482833872965204,
+   "alpha": 2.90771484375,
+   "third": 1.2026622468689587,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.027": {
+   "dcc": 4.586299982686192,
+   "dcc_signed": 4.586299982686192,
+   "tau": 1.3013968796890465,
+   "alpha": 2.7649658203125,
+   "third": 1.2651370471311543,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "06-2010-anest 20100224 093.003": {
+   "dcc": 4.73250862971299,
+   "dcc_signed": 4.73250862971299,
+   "tau": 1.3129075052942776,
+   "alpha": 2.88299560546875,
+   "third": 1.2923260698038659,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "06-2010-anest 20100224 093.008": {
+   "dcc": 4.50132215561788,
+   "dcc_signed": 4.50132215561788,
+   "tau": 1.3105762350507022,
+   "alpha": 2.787854003906249,
+   "third": 1.2637539039889347,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "06-2010-anest 20100224 093.013": {
+   "dcc": 4.332557452804337,
+   "dcc_signed": 4.332557452804337,
+   "tau": 1.3322332364714928,
+   "alpha": 2.8441772460937496,
+   "third": 1.2373140650013192,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "06-2010-anest 20100224 093.026": {
+   "dcc": 4.246245248179139,
+   "dcc_signed": 4.246245248179139,
+   "tau": 1.3313416443012311,
+   "alpha": 2.818286132812499,
+   "third": 1.2687573312586145,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.003": {
+   "dcc": 3.201952047835263,
+   "dcc_signed": 3.201952047835263,
+   "tau": 1.348009977027534,
+   "alpha": 2.558972167968749,
+   "third": 1.277925447075483,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.008": {
+   "dcc": 5.0419701184538255,
+   "dcc_signed": 5.0419701184538255,
+   "tau": 1.246475761144557,
+   "alpha": 2.5033447265624993,
+   "third": 1.0573912125810512,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.021": {
+   "dcc": 7.854478588867405,
+   "dcc_signed": 7.854478588867405,
+   "tau": 1.163306023355891,
+   "alpha": 2.4670898437499993,
+   "third": 1.1271292697400588,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.027": {
+   "dcc": 3.819724690752123,
+   "dcc_signed": 3.819724690752123,
+   "tau": 1.280104993309609,
+   "alpha": 2.4105102539062484,
+   "third": 1.2371595473140506,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.004": {
+   "dcc": 2.260613080487306,
+   "dcc_signed": 2.260613080487306,
+   "tau": 1.432519292723208,
+   "alpha": 2.536376953124999,
+   "third": 1.2935001681134226,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.010": {
+   "dcc": 3.776812164125233,
+   "dcc_signed": 3.776812164125233,
+   "tau": 1.3072681058718119,
+   "alpha": 2.5851928710937493,
+   "third": 1.3814982202053092,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.015": {
+   "dcc": 5.596000275330695,
+   "dcc_signed": 5.596000275330695,
+   "tau": 1.230421379004645,
+   "alpha": 2.579296874999999,
+   "third": 1.2614864382951734,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.028": {
+   "dcc": 2.850670339424743,
+   "dcc_signed": 2.850670339424743,
+   "tau": 1.3672744411209368,
+   "alpha": 2.516345214843749,
+   "third": 1.2859591626500344,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.003": {
+   "dcc": 4.471757328946037,
+   "dcc_signed": 4.471757328946037,
+   "tau": 1.3184352363525709,
+   "alpha": 2.780822753906249,
+   "third": 1.1108701913069363,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.008": {
+   "dcc": 4.2369046135672,
+   "dcc_signed": 4.2369046135672,
+   "tau": 1.3464846312577587,
+   "alpha": 2.850915527343749,
+   "third": 1.0943437856805094,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.021": {
+   "dcc": 4.595663074441935,
+   "dcc_signed": 4.595663074441935,
+   "tau": 1.2853588155591646,
+   "alpha": 2.6649169921874996,
+   "third": 1.2050580726776072,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.026": {
+   "dcc": 3.934839244204774,
+   "dcc_signed": 3.934839244204774,
+   "tau": 1.3442129464411239,
+   "alpha": 2.7513427734374996,
+   "third": 1.1275988588437196,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.005": {
+   "dcc": 3.165542794767976,
+   "dcc_signed": 3.165542794767976,
+   "tau": 1.3295747614141766,
+   "alpha": 2.4885131835937484,
+   "third": 1.354020790911901,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.010": {
+   "dcc": 2.787054443943613,
+   "dcc_signed": 2.787054443943613,
+   "tau": 1.3575141266978945,
+   "alpha": 2.4135131835937482,
+   "third": 1.1705099263217238,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.015": {
+   "dcc": 2.7398908161615854,
+   "dcc_signed": 2.7398908161615854,
+   "tau": 1.3970502050401457,
+   "alpha": 2.5477294921874987,
+   "third": 1.157756707905007,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.028": {
+   "dcc": 3.998122857360844,
+   "dcc_signed": 3.998122857360844,
+   "tau": 1.3046370796695863,
+   "alpha": 2.5826660156249996,
+   "third": 1.1748686225042384,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "13-2010-anest 20100322 132.003": {
+   "dcc": 4.845113772724639,
+   "dcc_signed": 4.845113772724639,
+   "tau": 1.2994978395040437,
+   "alpha": 2.8008544921875,
+   "third": 1.1845025154512565,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "13-2010-anest 20100322 132.008": {
+   "dcc": 4.326719892076868,
+   "dcc_signed": 4.326719892076868,
+   "tau": 1.3147792688408402,
+   "alpha": 2.754052734374999,
+   "third": 1.1958920241248232,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "13-2010-anest 20100322 132.013": {
+   "dcc": 5.851338907199336,
+   "dcc_signed": 5.851338907199336,
+   "tau": 1.2346872230743942,
+   "alpha": 2.6853881835937496,
+   "third": 1.3051974228161198,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "13-2010-anest 20100322 132.026": {
+   "dcc": 3.246810971850814,
+   "dcc_signed": 3.246810971850814,
+   "tau": 1.3611034473110768,
+   "alpha": 2.6260620117187488,
+   "third": 1.265682246294969,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 125.007": {
+   "dcc": 4.574981539848965,
+   "dcc_signed": 4.574981539848965,
+   "tau": 1.2584277188356443,
+   "alpha": 2.536779785156249,
+   "third": 1.3833873722024141,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.011": {
+   "dcc": 4.36040850632276,
+   "dcc_signed": 4.36040850632276,
+   "tau": 1.298469392769921,
+   "alpha": 2.7079833984374986,
+   "third": 1.3682985586553362,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.016": {
+   "dcc": 5.3477313877692545,
+   "dcc_signed": 5.3477313877692545,
+   "tau": 1.2415397399474515,
+   "alpha": 2.626098632812499,
+   "third": 1.3775616564519368,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.031": {
+   "dcc": 4.20571549953589,
+   "dcc_signed": 4.20571549953589,
+   "tau": 1.2856424100233579,
+   "alpha": 2.579992675781249,
+   "third": 1.3470575934868627,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.003": {
+   "dcc": 5.002427593377936,
+   "dcc_signed": 5.002427593377936,
+   "tau": 1.266799406678045,
+   "alpha": 2.6839233398437496,
+   "third": 1.3026617756124574,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.009": {
+   "dcc": 4.578586917988652,
+   "dcc_signed": 4.578586917988652,
+   "tau": 1.286615479636132,
+   "alpha": 2.693627929687499,
+   "third": 1.3481159342215925,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.014": {
+   "dcc": 5.497464366190399,
+   "dcc_signed": 5.497464366190399,
+   "tau": 1.2155151828116657,
+   "alpha": 2.4830932617187482,
+   "third": 1.3446166264728308,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.027": {
+   "dcc": 4.127712256900032,
+   "dcc_signed": 4.127712256900032,
+   "tau": 1.3021192444868372,
+   "alpha": 2.6402709960937485,
+   "third": 1.3155985475947138,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "20-2010-anest 20100414 131.004": {
+   "dcc": 1.7171153096666336,
+   "dcc_signed": 1.7171153096666336,
+   "tau": 1.5506295198954085,
+   "alpha": 2.6407104492187488,
+   "third": 1.2610518753947635,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "20-2010-anest 20100414 131.009": {
+   "dcc": 2.0238677865334562,
+   "dcc_signed": 2.0238677865334562,
+   "tau": 1.4730574178626048,
+   "alpha": 2.5591918945312493,
+   "third": 1.270437349677794,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "20-2010-anest 20100414 131.022": {
+   "dcc": 2.7617263913619627,
+   "dcc_signed": 2.7617263913619627,
+   "tau": 1.3887664566303044,
+   "alpha": 2.594787597656249,
+   "third": 1.3246429779834543,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "20-2010-anest 20100414 131.027": {
+   "dcc": 1.8381274515782242,
+   "dcc_signed": 1.8381274515782242,
+   "tau": 1.4938600171293985,
+   "alpha": 2.572558593749999,
+   "third": 1.3391626114245168,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "22-2010-anest 20100415 132.004": {
+   "dcc": 4.364619604512166,
+   "dcc_signed": 4.364619604512166,
+   "tau": 1.2956936585182581,
+   "alpha": 2.6401611328124988,
+   "third": 1.1708281632535695,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "22-2010-anest 20100415 132.009": {
+   "dcc": 4.169713701239884,
+   "dcc_signed": 4.169713701239884,
+   "tau": 1.3136868345539008,
+   "alpha": 2.677954101562499,
+   "third": 1.209460449179545,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "22-2010-anest 20100415 132.014": {
+   "dcc": 4.96371369588966,
+   "dcc_signed": 4.96371369588966,
+   "tau": 1.3066685928710866,
+   "alpha": 2.8705810546874995,
+   "third": 1.1408435707335194,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "22-2010-anest 20100415 154.003": {
+   "dcc": 3.9026484604366742,
+   "dcc_signed": 3.9026484604366742,
+   "tau": 1.3032540642013637,
+   "alpha": 2.560986328124999,
+   "third": 1.2388590557765418,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.003": {
+   "dcc": 3.25719943321221,
+   "dcc_signed": 3.25719943321221,
+   "tau": 1.3428281903856714,
+   "alpha": 2.5227539062499984,
+   "third": 1.1959285339762382,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.008": {
+   "dcc": 3.327304141467,
+   "dcc_signed": 3.327304141467,
+   "tau": 1.3639237224510885,
+   "alpha": 2.6238647460937496,
+   "third": 1.087594722536608,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.022": {
+   "dcc": 3.742883720083663,
+   "dcc_signed": 3.742883720083663,
+   "tau": 1.2760685761416093,
+   "alpha": 2.4066650390624984,
+   "third": 1.3472040527408695,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.027": {
+   "dcc": 2.6730618837865467,
+   "dcc_signed": 2.6730618837865467,
+   "tau": 1.2981914562695405,
+   "alpha": 2.172326660156248,
+   "third": 1.2629135891845906,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.003": {
+   "dcc": 3.595559566764254,
+   "dcc_signed": 3.595559566764254,
+   "tau": 1.3418051770205053,
+   "alpha": 2.6586547851562496,
+   "third": 1.2520654211684574,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.010": {
+   "dcc": 3.671300515108361,
+   "dcc_signed": 3.671300515108361,
+   "tau": 1.3076635314035892,
+   "alpha": 2.5239624023437486,
+   "third": 1.26480271503085,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.015": {
+   "dcc": 4.098515465374364,
+   "dcc_signed": 4.098515465374364,
+   "tau": 1.24939152330087,
+   "alpha": 2.3518432617187486,
+   "third": 1.3324094313376018,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.028": {
+   "dcc": 4.716412011078003,
+   "dcc_signed": 4.716412011078003,
+   "tau": 1.2733546826319415,
+   "alpha": 2.629028320312499,
+   "third": 1.2227427411788612,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.003": {
+   "dcc": 2.405689407124526,
+   "dcc_signed": 2.405689407124526,
+   "tau": 1.355254137427191,
+   "alpha": 2.285412597656248,
+   "third": 1.225898818622736,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.008": {
+   "dcc": 2.3117720825493535,
+   "dcc_signed": 2.3117720825493535,
+   "tau": 1.3412128057373727,
+   "alpha": 2.222497558593748,
+   "third": 1.2869913870627938,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.021": {
+   "dcc": 3.6720330076692695,
+   "dcc_signed": 3.6720330076692695,
+   "tau": 1.283945030931644,
+   "alpha": 2.419702148437498,
+   "third": 1.3080267034794497,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.026": {
+   "dcc": 1.7081566836083515,
+   "dcc_signed": 1.7081566836083515,
+   "tau": 1.4234681166672236,
+   "alpha": 2.3244873046874988,
+   "third": 1.4292837744853886,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.003": {
+   "dcc": 4.008240945339825,
+   "dcc_signed": 4.008240945339825,
+   "tau": 1.2916578349183934,
+   "alpha": 2.5729980468749987,
+   "third": 1.403947530245166,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.008": {
+   "dcc": 4.568392112507359,
+   "dcc_signed": 4.568392112507359,
+   "tau": 1.2443160628312226,
+   "alpha": 2.414575195312498,
+   "third": 1.2298790873320666,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.013": {
+   "dcc": 4.8214558841820345,
+   "dcc_signed": 4.8214558841820345,
+   "tau": 1.2409540805434722,
+   "alpha": 2.4660644531249987,
+   "third": 1.262244325388688,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.026": {
+   "dcc": 4.256664056467218,
+   "dcc_signed": 4.256664056467218,
+   "tau": 1.3019294122465073,
+   "alpha": 2.647558593749999,
+   "third": 1.1887297342839438,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.001": {
+   "dcc": 3.3458775266027074,
+   "dcc_signed": 3.3458775266027074,
+   "tau": 1.3400419919959203,
+   "alpha": 2.5588623046874988,
+   "third": 1.2388344013740045,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.010": {
+   "dcc": 2.305984411289577,
+   "dcc_signed": 2.305984411289577,
+   "tau": 1.3641631708414268,
+   "alpha": 2.2803588867187488,
+   "third": 1.205366750410648,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.023": {
+   "dcc": 3.8639195036544223,
+   "dcc_signed": 3.8639195036544223,
+   "tau": 1.2662788515169685,
+   "alpha": 2.3526855468749988,
+   "third": 1.2185166767093873,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.028": {
+   "dcc": 2.874611632349479,
+   "dcc_signed": 2.874611632349479,
+   "tau": 1.3600024718104644,
+   "alpha": 2.4824707031249984,
+   "third": 1.2670204801012792,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.004": {
+   "dcc": 3.216166233422774,
+   "dcc_signed": 3.216166233422774,
+   "tau": 1.3444453711047784,
+   "alpha": 2.536193847656249,
+   "third": 1.2533793689468973,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.011": {
+   "dcc": 3.6271291294368293,
+   "dcc_signed": 3.6271291294368293,
+   "tau": 1.3841785681002283,
+   "alpha": 2.8384277343749993,
+   "third": 1.1533178570477274,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.016": {
+   "dcc": 3.3998385366730344,
+   "dcc_signed": 3.3998385366730344,
+   "tau": 1.4008802872370907,
+   "alpha": 2.8380615234374997,
+   "third": 1.1749384760502946,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.029": {
+   "dcc": 2.593431476585389,
+   "dcc_signed": 2.593431476585389,
+   "tau": 1.3915481656313906,
+   "alpha": 2.5192749023437484,
+   "third": 1.3099895977790244,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "29-2010-anest 20100921 142.005": {
+   "dcc": 4.455292366261024,
+   "dcc_signed": 4.455292366261024,
+   "tau": 1.3148865312921085,
+   "alpha": 2.74866943359375,
+   "third": 1.13258675942114,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "29-2010-anest 20100921 142.010": {
+   "dcc": 4.496730973648708,
+   "dcc_signed": 4.496730973648708,
+   "tau": 1.3271378737673194,
+   "alpha": 2.8390869140624995,
+   "third": 1.0913158216634802,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "29-2010-anest 20100921 142.023": {
+   "dcc": 4.373883212347695,
+   "dcc_signed": 4.373883212347695,
+   "tau": 1.3235649708317623,
+   "alpha": 2.7959472656249993,
+   "third": 1.1686173100321635,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "29-2010-anest 20100921 142.028": {
+   "dcc": 4.087387379576289,
+   "dcc_signed": 4.087387379576289,
+   "tau": 1.3139564671824058,
+   "alpha": 2.6952392578124993,
+   "third": 1.31174436746712,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  }
+ }
+}

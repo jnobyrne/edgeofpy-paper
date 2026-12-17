@@ -1,0 +1,7 @@
+edgeofpy==1.0.0
+numpy
+scipy
+matplotlib
+pandas
+statsmodels
+h5py

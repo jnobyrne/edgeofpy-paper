@@ -1,0 +1,1038 @@
+{
+ "n_avalanches_per_estimate": 1424,
+ "recordings": {
+  "02-2010-anest 20100210 135.003": {
+   "dcc": 3.6176810723572856,
+   "dcc_signed": 3.6176810723572856,
+   "tau": 1.4019787444863097,
+   "alpha": 2.999999999999999,
+   "third": 1.3426122345435605,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "02-2010-anest 20100210 135.006": {
+   "dcc": 4.031795279910732,
+   "dcc_signed": 4.031795279910732,
+   "tau": 1.3917648846001167,
+   "alpha": 2.999999999999999,
+   "third": 1.072597680719705,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "02-2010-anest 20100210 135.014": {
+   "dcc": 3.640274794688963,
+   "dcc_signed": 3.640274794688963,
+   "tau": 1.402354595429006,
+   "alpha": 2.999999999999999,
+   "third": 1.3329347944502499,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "02-2010-anest- 20100210 16.003": {
+   "dcc": 4.207091355357254,
+   "dcc_signed": 4.207091355357254,
+   "tau": 1.3533537917199894,
+   "alpha": 2.93609619140625,
+   "third": 1.2986911990556822,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.003": {
+   "dcc": 2.462835972771059,
+   "dcc_signed": 2.462835972771059,
+   "tau": 1.5105052963968213,
+   "alpha": 2.8384277343749997,
+   "third": 1.1183486635426612,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.008": {
+   "dcc": 2.0560547206388406,
+   "dcc_signed": 2.0560547206388406,
+   "tau": 1.4897202754492473,
+   "alpha": 2.605847167968749,
+   "third": 1.2116391279619692,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.021": {
+   "dcc": 2.169905692692193,
+   "dcc_signed": 2.169905692692193,
+   "tau": 1.4882829840951546,
+   "alpha": 2.668652343749999,
+   "third": 1.2346072203775675,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.026": {
+   "dcc": 1.8234134124182733,
+   "dcc_signed": 1.8234134124182733,
+   "tau": 1.5947335071120123,
+   "alpha": 2.853369140625,
+   "third": 1.299640960770828,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.004": {
+   "dcc": 3.417020417278492,
+   "dcc_signed": 3.417020417278492,
+   "tau": 1.418051189592727,
+   "alpha": 2.999999999999999,
+   "third": 1.3740042735968405,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "05-2010-anest 20100223 095.009": {
+   "dcc": 3.523362062646962,
+   "dcc_signed": 3.523362062646962,
+   "tau": 1.4181820732970358,
+   "alpha": 2.999999999999999,
+   "third": 1.282580929445628,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "05-2010-anest 20100223 095.022": {
+   "dcc": 4.286165837976867,
+   "dcc_signed": 4.286165837976867,
+   "tau": 1.3553384106158857,
+   "alpha": 2.999999999999999,
+   "third": 1.335614413455727,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "05-2010-anest 20100223 095.027": {
+   "dcc": 3.3992453977101187,
+   "dcc_signed": 3.3992453977101187,
+   "tau": 1.4288869633036487,
+   "alpha": 2.999999999999999,
+   "third": 1.2566530962256968,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "06-2010-anest 20100224 093.003": {
+   "dcc": 3.3785501789924206,
+   "dcc_signed": 3.3785501789924206,
+   "tau": 1.4167491131536092,
+   "alpha": 2.999999999999999,
+   "third": 1.4071386649948927,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "06-2010-anest 20100224 093.008": {
+   "dcc": 3.207602540929135,
+   "dcc_signed": 3.207602540929135,
+   "tau": 1.4426324292508157,
+   "alpha": 2.999999999999999,
+   "third": 1.3132939158477137,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "06-2010-anest 20100224 093.013": {
+   "dcc": 3.2271053652553103,
+   "dcc_signed": 3.2271053652553103,
+   "tau": 1.4405199711046923,
+   "alpha": 2.999999999999999,
+   "third": 1.3172737993712684,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "06-2010-anest 20100224 093.026": {
+   "dcc": 2.9213477378998434,
+   "dcc_signed": 2.9213477378998434,
+   "tau": 1.4710905593088166,
+   "alpha": 2.999999999999999,
+   "third": 1.3449147673169342,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "07-2010-anest 20100226 133.003": {
+   "dcc": 3.1414110750056325,
+   "dcc_signed": 3.1414110750056325,
+   "tau": 1.3971740919040074,
+   "alpha": 2.735632324218749,
+   "third": 1.2224399144860127,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.008": {
+   "dcc": 4.195226310681357,
+   "dcc_signed": 4.195226310681357,
+   "tau": 1.3222187245618415,
+   "alpha": 2.7658447265624995,
+   "third": 1.2831998895022967,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.021": {
+   "dcc": 6.456850247218958,
+   "dcc_signed": 6.456850247218958,
+   "tau": 1.2167459259341746,
+   "alpha": 2.6362060546874995,
+   "third": 1.0939312532543746,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "07-2010-anest 20100226 133.027": {
+   "dcc": 3.678823141555598,
+   "dcc_signed": 3.678823141555598,
+   "tau": 1.3396457156685508,
+   "alpha": 2.6790893554687494,
+   "third": 1.2650390312599944,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.004": {
+   "dcc": 1.9111891096757314,
+   "dcc_signed": 1.9111891096757314,
+   "tau": 1.5793783544187239,
+   "alpha": 2.9187744140625,
+   "third": 1.3936039542208243,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.010": {
+   "dcc": 3.502222825758704,
+   "dcc_signed": 3.502222825758704,
+   "tau": 1.3793548846167305,
+   "alpha": 2.8601074218749996,
+   "third": 1.387516299937578,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.015": {
+   "dcc": 5.430645997785009,
+   "dcc_signed": 5.430645997785009,
+   "tau": 1.2791054669260111,
+   "alpha": 2.83157958984375,
+   "third": 1.1256408024024271,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.028": {
+   "dcc": 2.567625654503681,
+   "dcc_signed": 2.567625654503681,
+   "tau": 1.475600874129421,
+   "alpha": 2.8448730468749996,
+   "third": 1.3155491950204492,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.003": {
+   "dcc": 2.9012583296244676,
+   "dcc_signed": 2.9012583296244676,
+   "tau": 1.475170031471402,
+   "alpha": 2.999999999999999,
+   "third": 1.3188519916216572,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "09-2010-anest 20100301 135.008": {
+   "dcc": 2.9139182611586465,
+   "dcc_signed": 2.9139182611586465,
+   "tau": 1.501156238552897,
+   "alpha": 2.999999999999999,
+   "third": 1.07059847534556,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "09-2010-anest 20100301 135.021": {
+   "dcc": 3.1242499578113083,
+   "dcc_signed": 3.1242499578113083,
+   "tau": 1.4424985803677157,
+   "alpha": 2.999999999999999,
+   "third": 1.3996126029098117,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "09-2010-anest 20100301 135.026": {
+   "dcc": 2.8963832923885713,
+   "dcc_signed": 2.8963832923885713,
+   "tau": 1.4954308514279457,
+   "alpha": 2.999999999999999,
+   "third": 1.1093788938310263,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "10-2010-anest 20100305 130.005": {
+   "dcc": 3.0583457935207408,
+   "dcc_signed": 3.0583457935207408,
+   "tau": 1.3676503119423469,
+   "alpha": 2.617639160156249,
+   "third": 1.3406287336399447,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.010": {
+   "dcc": 2.5043827588971834,
+   "dcc_signed": 2.5043827588971834,
+   "tau": 1.4216138365362454,
+   "alpha": 2.5863647460937487,
+   "third": 1.2554622684736438,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.015": {
+   "dcc": 2.5992198594422664,
+   "dcc_signed": 2.5992198594422664,
+   "tau": 1.4606612255517097,
+   "alpha": 2.7194091796874993,
+   "third": 1.1332609405822054,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.028": {
+   "dcc": 3.9063460236557264,
+   "dcc_signed": 3.9063460236557264,
+   "tau": 1.367530996149401,
+   "alpha": 2.8695922851562496,
+   "third": 1.1611812949646878,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "13-2010-anest 20100322 132.003": {
+   "dcc": 3.4716306612699364,
+   "dcc_signed": 3.4716306612699364,
+   "tau": 1.4299882691129195,
+   "alpha": 2.999999999999999,
+   "third": 1.2111593389070134,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "13-2010-anest 20100322 132.008": {
+   "dcc": 3.2633860367832943,
+   "dcc_signed": 3.2633860367832943,
+   "tau": 1.4426952233679309,
+   "alpha": 2.999999999999999,
+   "third": 1.26503327049102,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "13-2010-anest 20100322 132.013": {
+   "dcc": 4.241642748494563,
+   "dcc_signed": 4.241642748494563,
+   "tau": 1.3623812061614158,
+   "alpha": 2.999999999999999,
+   "third": 1.3098899324723756,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "13-2010-anest 20100322 132.026": {
+   "dcc": 2.807238541719811,
+   "dcc_signed": 2.807238541719811,
+   "tau": 1.4867069663396544,
+   "alpha": 2.999999999999999,
+   "third": 1.325768389568147,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "14-2010-anest 20100324 125.007": {
+   "dcc": 3.857402445109939,
+   "dcc_signed": 3.857402445109939,
+   "tau": 1.3450104052922665,
+   "alpha": 2.8226074218749995,
+   "third": 1.4226954588593765,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.011": {
+   "dcc": 3.3728712033891552,
+   "dcc_signed": 3.3728712033891552,
+   "tau": 1.426276124904447,
+   "alpha": 2.999999999999999,
+   "third": 1.3422145379510213,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "14-2010-anest 20100324 132.016": {
+   "dcc": 4.1460996321398635,
+   "dcc_signed": 4.1460996321398635,
+   "tau": 1.3391152002157571,
+   "alpha": 2.9073486328125004,
+   "third": 1.4676769898394655,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.031": {
+   "dcc": 3.760837477882203,
+   "dcc_signed": 3.760837477882203,
+   "tau": 1.377553595538579,
+   "alpha": 2.9173828125,
+   "third": 1.3126244483407608,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.003": {
+   "dcc": 4.285585120034732,
+   "dcc_signed": 4.285585120034732,
+   "tau": 1.3570329833069128,
+   "alpha": 2.999999999999999,
+   "third": 1.3294510224830236,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "18-2010-anest 20100331 140.009": {
+   "dcc": 3.6626224627529855,
+   "dcc_signed": 3.6626224627529855,
+   "tau": 1.4063331458831072,
+   "alpha": 2.999999999999999,
+   "third": 1.2592165831693825,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "18-2010-anest 20100331 140.014": {
+   "dcc": 4.834055949121644,
+   "dcc_signed": 4.834055949121644,
+   "tau": 1.2846307739143787,
+   "alpha": 2.76148681640625,
+   "third": 1.3549997689234083,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.027": {
+   "dcc": 3.7828575142539687,
+   "dcc_signed": 3.7828575142539687,
+   "tau": 1.3867207385668818,
+   "alpha": 2.993225097656249,
+   "third": 1.3277479558075989,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "20-2010-anest 20100414 131.004": {
+   "dcc": 1.335882934734153,
+   "dcc_signed": 1.335882934734153,
+   "tau": 1.7343433290691335,
+   "alpha": 2.999999999999999,
+   "third": 1.371114650613937,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "20-2010-anest 20100414 131.009": {
+   "dcc": 1.659045093801864,
+   "dcc_signed": 1.659045093801864,
+   "tau": 1.6610862591024838,
+   "alpha": 2.999999999999999,
+   "third": 1.3646176643186148,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "20-2010-anest 20100414 131.022": {
+   "dcc": 2.297493386221678,
+   "dcc_signed": 2.297493386221678,
+   "tau": 1.534847766707104,
+   "alpha": 2.999999999999999,
+   "third": 1.4375731301968155,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "20-2010-anest 20100414 131.027": {
+   "dcc": 1.622973139619533,
+   "dcc_signed": 1.622973139619533,
+   "tau": 1.6466163106480018,
+   "alpha": 2.97652587890625,
+   "third": 1.4117394451995213,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "22-2010-anest 20100415 132.004": {
+   "dcc": 3.528446460511017,
+   "dcc_signed": 3.528446460511017,
+   "tau": 1.4227463269011538,
+   "alpha": 2.999999999999999,
+   "third": 1.2067125457721048,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "22-2010-anest 20100415 132.009": {
+   "dcc": 3.4498321767656996,
+   "dcc_signed": 3.4498321767656996,
+   "tau": 1.417339224268089,
+   "alpha": 2.987182617187499,
+   "third": 1.2607660120018922,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "22-2010-anest 20100415 132.014": {
+   "dcc": 3.5069878254702855,
+   "dcc_signed": 3.5069878254702855,
+   "tau": 1.4347584120794012,
+   "alpha": 2.999999999999999,
+   "third": 1.0920189605092474,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "22-2010-anest 20100415 154.003": {
+   "dcc": 3.5096807765470572,
+   "dcc_signed": 3.5096807765470572,
+   "tau": 1.4060629121802006,
+   "alpha": 2.908154296875,
+   "third": 1.2094041971793619,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.003": {
+   "dcc": 2.9928083739277893,
+   "dcc_signed": 2.9928083739277893,
+   "tau": 1.4475699568550433,
+   "alpha": 2.90745849609375,
+   "third": 1.2518851597613327,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.008": {
+   "dcc": 3.0023939638190806,
+   "dcc_signed": 3.0023939638190806,
+   "tau": 1.494077220657155,
+   "alpha": 2.999157714843749,
+   "third": 1.0247549598516654,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (2.999) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "23-2010-anest 20100420 094.022": {
+   "dcc": 3.6407509207076583,
+   "dcc_signed": 3.6407509207076583,
+   "tau": 1.327845520506374,
+   "alpha": 2.6261352539062495,
+   "third": 1.3401551660199624,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.027": {
+   "dcc": 2.130073090038458,
+   "dcc_signed": 2.130073090038458,
+   "tau": 1.4315891840814745,
+   "alpha": 2.500744628906249,
+   "third": 1.3482937810504656,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.003": {
+   "dcc": 3.1357496411515453,
+   "dcc_signed": 3.1357496411515453,
+   "tau": 1.438926206731816,
+   "alpha": 2.91650390625,
+   "third": 1.2291244674668698,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.010": {
+   "dcc": 2.925146912741549,
+   "dcc_signed": 2.925146912741549,
+   "tau": 1.4260241838567813,
+   "alpha": 2.8135253906249997,
+   "third": 1.3151782512302552,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.015": {
+   "dcc": 3.698070127236281,
+   "dcc_signed": 3.698070127236281,
+   "tau": 1.3151684274141093,
+   "alpha": 2.5786010742187493,
+   "third": 1.2989196210638951,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.028": {
+   "dcc": 4.188578330121348,
+   "dcc_signed": 4.188578330121348,
+   "tau": 1.3729001116512611,
+   "alpha": 2.999999999999999,
+   "third": 1.1430846462044753,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "25-2010-anest 20100422 133.003": {
+   "dcc": 2.1127839615896598,
+   "dcc_signed": 2.1127839615896598,
+   "tau": 1.5276941370496122,
+   "alpha": 2.7526245117187496,
+   "third": 1.191545801265712,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.008": {
+   "dcc": 1.9676054769632925,
+   "dcc_signed": 1.9676054769632925,
+   "tau": 1.5437337402215718,
+   "alpha": 2.7814086914062495,
+   "third": 1.301026951524296,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.021": {
+   "dcc": 3.227639205323871,
+   "dcc_signed": 3.227639205323871,
+   "tau": 1.3616096206651802,
+   "alpha": 2.645361328124999,
+   "third": 1.3110339020608812,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.026": {
+   "dcc": 1.5038610988809826,
+   "dcc_signed": 1.5038610988809826,
+   "tau": 1.5923553183141461,
+   "alpha": 2.7655883789062496,
+   "third": 1.4672345330595706,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.003": {
+   "dcc": 3.5194326520077874,
+   "dcc_signed": 3.5194326520077874,
+   "tau": 1.394502934795042,
+   "alpha": 2.92979736328125,
+   "third": 1.3364245286925613,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.008": {
+   "dcc": 4.198461139796386,
+   "dcc_signed": 4.198461139796386,
+   "tau": 1.3245257735588964,
+   "alpha": 2.749145507812499,
+   "third": 1.2163885406302046,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.013": {
+   "dcc": 4.527136982885098,
+   "dcc_signed": 4.527136982885098,
+   "tau": 1.2943143172860017,
+   "alpha": 2.7069580078124993,
+   "third": 1.2626601761018654,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.026": {
+   "dcc": 3.659664510197854,
+   "dcc_signed": 3.659664510197854,
+   "tau": 1.4069616359097967,
+   "alpha": 2.999999999999999,
+   "third": 1.266912004568025,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "27-2010-anest 20100823 104.001": {
+   "dcc": 3.1059991841286365,
+   "dcc_signed": 3.1059991841286365,
+   "tau": 1.4135289604691752,
+   "alpha": 2.8161621093749996,
+   "third": 1.261753450455274,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.010": {
+   "dcc": 2.1955354624889236,
+   "dcc_signed": 2.1955354624889236,
+   "tau": 1.4993939832807799,
+   "alpha": 2.6985351562499993,
+   "third": 1.210147778544635,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.023": {
+   "dcc": 3.523300586772007,
+   "dcc_signed": 3.523300586772007,
+   "tau": 1.3115546459100307,
+   "alpha": 2.4898681640624982,
+   "third": 1.2591547952881024,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "27-2010-anest 20100823 104.028": {
+   "dcc": 2.43517242644206,
+   "dcc_signed": 2.43517242644206,
+   "tau": 1.4804865447138362,
+   "alpha": 2.8230834960937496,
+   "third": 1.3456171254806213,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.004": {
+   "dcc": 3.0183603109783195,
+   "dcc_signed": 3.0183603109783195,
+   "tau": 1.4117831423539382,
+   "alpha": 2.7087524414062494,
+   "third": 1.1324426067618654,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.011": {
+   "dcc": 2.784926048399128,
+   "dcc_signed": 2.784926048399128,
+   "tau": 1.512640083732066,
+   "alpha": 2.999999999999999,
+   "third": 1.1278256092460242,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "28-2010-anest 20100824 092.016": {
+   "dcc": 2.8014026563234733,
+   "dcc_signed": 2.8014026563234733,
+   "tau": 1.5149300153448173,
+   "alpha": 2.999999999999999,
+   "third": 1.096911053082303,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "28-2010-anest 20100824 092.029": {
+   "dcc": 2.2976087751038876,
+   "dcc_signed": 2.2976087751038876,
+   "tau": 1.5154749153499105,
+   "alpha": 2.8450927734374996,
+   "third": 1.269572763582627,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "29-2010-anest 20100921 142.005": {
+   "dcc": 3.3652942678119997,
+   "dcc_signed": 3.3652942678119997,
+   "tau": 1.4396624317856412,
+   "alpha": 2.999999999999999,
+   "third": 1.1937209714776724,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "29-2010-anest 20100921 142.010": {
+   "dcc": 3.390021451322628,
+   "dcc_signed": 3.390021451322628,
+   "tau": 1.4555028608503517,
+   "alpha": 2.999999999999999,
+   "third": 0.9999120984624693,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "29-2010-anest 20100921 142.023": {
+   "dcc": 2.9717915342108885,
+   "dcc_signed": 2.9717915342108885,
+   "tau": 1.460146957522665,
+   "alpha": 2.999999999999999,
+   "third": 1.403482494021793,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  },
+  "29-2010-anest 20100921 142.028": {
+   "dcc": 3.380829418503927,
+   "dcc_signed": 3.380829418503927,
+   "tau": 1.4410622752746325,
+   "alpha": 2.999999999999999,
+   "third": 1.1794080804993667,
+   "size_decades": 2.1335389083702174,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla"
+   ]
+  }
+ }
+}

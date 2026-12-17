@@ -1,0 +1,23 @@
+{
+ "n_recordings": 80,
+ "mean_iei_ms_median": 13.191660799341966,
+ "bin4": {
+  "n_avalanches_median": 10842.5,
+  "n_avalanches_min": 5133,
+  "frac_all_channels_pooled": 6.979933853493515e-06,
+  "frac_all_channels_max": 0.00029486927462158444
+ },
+ "bin8": {
+  "n_avalanches_median": 8453.5,
+  "n_avalanches_min": 4209,
+  "frac_all_channels_pooled": 4.967971637398288e-05,
+  "frac_all_channels_max": 0.0009107468123861566
+ },
+ "bin12": {
+  "n_avalanches_median": 7142.5,
+  "n_avalanches_min": 3730,
+  "frac_all_channels_pooled": 0.00015627161083698715,
+  "frac_all_channels_max": 0.0015234613040828763
+ },
+ "chosen_bin_ms": 12
+}

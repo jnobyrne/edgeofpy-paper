@@ -1,0 +1,1390 @@
+{
+ "bin_ms": 12,
+ "n_recordings": 80,
+ "n_avalanches_pooled": 556723,
+ "n_avalanches_per_estimate": 3730,
+ "size_range": [
+  27.0,
+  null
+ ],
+ "dur_range": [
+  2.0,
+  null
+ ],
+ "pooled": {
+  "dcc": 0.2382149675110139,
+  "dcc_signed": -0.2382149675110139,
+  "tau": 2.9752919040215877,
+  "alpha": 2.7126708984374988,
+  "third": 1.1052619568448907,
+  "size_decades": 1.4551269610134945,
+  "dur_decades": 1.5440680443502757
+ },
+ "pooled_xmin_grid": [
+  [
+   0.2975382995527772,
+   0.19043910114309348,
+   0.41321120478823015
+  ],
+  [
+   0.5742484296362267,
+   0.2382149675110139,
+   0.08735673157966883
+  ],
+  [
+   0.5811630768433727,
+   0.248926507626141,
+   0.09986531116130282
+  ]
+ ],
+ "powerlaw_version": "2.0.0",
+ "recordings": {
+  "02-2010-anest 20100210 135.003": {
+   "dcc": 0.23746538165884867,
+   "dcc_signed": -0.23746538165884867,
+   "tau": 2.9438667082172243,
+   "alpha": 2.8102661132812496,
+   "third": 1.1688093074118715,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1204.0,
+   "n_tail_durations": 3319.0,
+   "size_decades": 1.0355038561951222,
+   "dur_decades": 1.1903316981702914,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "02-2010-anest 20100210 135.006": {
+   "dcc": 0.23637023789750428,
+   "dcc_signed": -0.23637023789750428,
+   "tau": 2.9605347222216913,
+   "alpha": 2.8375122070312497,
+   "third": 1.1704676858867593,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1392.0,
+   "n_tail_durations": 3740.0,
+   "size_decades": 1.2021046914205993,
+   "dur_decades": 1.1903316981702914,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "02-2010-anest 20100210 135.014": {
+   "dcc": 0.2146584736471674,
+   "dcc_signed": -0.2146584736471674,
+   "tau": 2.979327667153024,
+   "alpha": 2.79993896484375,
+   "third": 1.1297516143268802,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1306.0,
+   "n_tail_durations": 3282.0,
+   "size_decades": 1.2091176728114346,
+   "dur_decades": 1.0969100130080565,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "02-2010-anest- 20100210 16.003": {
+   "dcc": 0.20096975948656842,
+   "dcc_signed": -0.20096975948656842,
+   "tau": 2.8281344008725906,
+   "alpha": 2.743908691406249,
+   "third": 1.1583478670638332,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1269.0,
+   "n_tail_durations": 3093.0,
+   "size_decades": 1.287137924708287,
+   "dur_decades": 1.3222192947339193,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.003": {
+   "dcc": 0.25935055120017747,
+   "dcc_signed": -0.25935055120017747,
+   "tau": 2.999999999999999,
+   "alpha": 2.599218749999999,
+   "third": 1.0575699562322955,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1036.0,
+   "n_tail_durations": 3220.0,
+   "size_decades": 0.838149180058929,
+   "dur_decades": 1.021189299069938,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.84 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "03-2010-anest 20100211 142.008": {
+   "dcc": 0.2804499656522061,
+   "dcc_signed": -0.2804499656522061,
+   "tau": 2.6558499710688546,
+   "alpha": 2.4219726562499986,
+   "third": 1.144687877694321,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 956.0,
+   "n_tail_durations": 2906.0,
+   "size_decades": 1.4551269610134945,
+   "dur_decades": 1.5440680443502757,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "03-2010-anest 20100211 142.021": {
+   "dcc": 0.21924447004950198,
+   "dcc_signed": -0.21924447004950198,
+   "tau": 2.999999999999999,
+   "alpha": 2.711608886718749,
+   "third": 1.0753736111836956,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 610.0,
+   "n_tail_durations": 2143.0,
+   "size_decades": 0.8782664032669114,
+   "dur_decades": 0.9777236052888477,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.98 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.88 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "03-2010-anest 20100211 142.026": {
+   "dcc": 0.4088659707047114,
+   "dcc_signed": -0.4088659707047114,
+   "tau": 2.903608822392938,
+   "alpha": 2.4642700195312486,
+   "third": 1.1798650073394314,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 939.0,
+   "n_tail_durations": 3397.0,
+   "size_decades": 1.120086233813888,
+   "dur_decades": 1.380211241711606,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.004": {
+   "dcc": 0.20741313246555437,
+   "dcc_signed": -0.20741313246555437,
+   "tau": 2.828913961173649,
+   "alpha": 2.75745849609375,
+   "third": 1.1663890761817801,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1613.0,
+   "n_tail_durations": 3720.0,
+   "size_decades": 1.0764921075368437,
+   "dur_decades": 1.0791812460476249,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.009": {
+   "dcc": 0.24658081052465847,
+   "dcc_signed": -0.24658081052465847,
+   "tau": 2.896427265192647,
+   "alpha": 2.669824218749999,
+   "third": 1.130514822806154,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1781.0,
+   "n_tail_durations": 3981.0,
+   "size_decades": 0.9070927294456176,
+   "dur_decades": 1.0791812460476249,
+   "warnings": [
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.91 decades (< 1); a power law cannot be established over"
+   ]
+  },
+  "05-2010-anest 20100223 095.022": {
+   "dcc": 0.22393700068677386,
+   "dcc_signed": -0.22393700068677386,
+   "tau": 2.9888969860522754,
+   "alpha": 2.793603515624999,
+   "third": 1.1298182832997328,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1662.0,
+   "n_tail_durations": 3476.0,
+   "size_decades": 1.0599979296752853,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "05-2010-anest 20100223 095.027": {
+   "dcc": 0.2414267102890778,
+   "dcc_signed": -0.2414267102890778,
+   "tau": 2.999999999999999,
+   "alpha": 2.83590087890625,
+   "third": 1.1632855293313422,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1759.0,
+   "n_tail_durations": 4041.0,
+   "size_decades": 1.0173425557460924,
+   "dur_decades": 1.0969100130080565,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "06-2010-anest 20100224 093.003": {
+   "dcc": 0.16556239236790593,
+   "dcc_signed": -0.16556239236790593,
+   "tau": 2.999999999999999,
+   "alpha": 2.991284179687499,
+   "third": 1.1571876456731764,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1183.0,
+   "n_tail_durations": 3073.0,
+   "size_decades": 0.9836095838118306,
+   "dur_decades": 1.0,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.98 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "06-2010-anest 20100224 093.008": {
+   "dcc": 0.27015197976486266,
+   "dcc_signed": -0.27015197976486266,
+   "tau": 2.999999999999999,
+   "alpha": 2.764343261718749,
+   "third": 1.1508883098223164,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1414.0,
+   "n_tail_durations": 3421.0,
+   "size_decades": 0.9967710298698015,
+   "dur_decades": 1.0969100130080565,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 1.00 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "06-2010-anest 20100224 093.013": {
+   "dcc": 0.18304060022517077,
+   "dcc_signed": -0.18304060022517077,
+   "tau": 2.999999999999999,
+   "alpha": 2.999999999999999,
+   "third": 1.1765564183168031,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1082.0,
+   "n_tail_durations": 3138.0,
+   "size_decades": 1.0063867986614006,
+   "dur_decades": 0.9777236052888477,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted duration exponent alpha (3.000) is at 3, the upper limit of the range searched by powerla",
+    "The fitted range of avalanche durations spans 0.98 decades (< 1); a power law cannot be established ",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "06-2010-anest 20100224 093.026": {
+   "dcc": 0.2146343960901923,
+   "dcc_signed": -0.2146343960901923,
+   "tau": 2.999999999999999,
+   "alpha": 2.8758911132812495,
+   "third": 1.1534725904141268,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1394.0,
+   "n_tail_durations": 3655.0,
+   "size_decades": 0.8761322737542255,
+   "dur_decades": 0.9294189257142927,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.93 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.88 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "07-2010-anest 20100226 133.003": {
+   "dcc": 0.3223597313316474,
+   "dcc_signed": -0.3223597313316474,
+   "tau": 2.999999999999999,
+   "alpha": 2.7839355468749996,
+   "third": 1.2189482157877776,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 578.0,
+   "n_tail_durations": 1812.0,
+   "size_decades": 0.9433845818511166,
+   "dur_decades": 1.0969100130080565,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.94 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "07-2010-anest 20100226 133.008": {
+   "dcc": 0.14021811192726263,
+   "dcc_signed": -0.14021811192726263,
+   "tau": 2.999999999999999,
+   "alpha": 2.8233398437499995,
+   "third": 1.0515031742924594,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 603.0,
+   "n_tail_durations": 1674.0,
+   "size_decades": 0.7834800838887106,
+   "dur_decades": 0.9294189257142927,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.93 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.78 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "07-2010-anest 20100226 133.021": {
+   "dcc": 0.09294608389560449,
+   "dcc_signed": -0.09294608389560449,
+   "tau": 2.946103362736386,
+   "alpha": 2.8031982421874995,
+   "third": 1.0198184454426968,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 760.0,
+   "n_tail_durations": 1684.0,
+   "size_decades": 0.9506532784158811,
+   "dur_decades": 1.0606978403536116,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.95 decades (< 1); a power law cannot be established over"
+   ]
+  },
+  "07-2010-anest 20100226 133.027": {
+   "dcc": 0.0825784177593446,
+   "dcc_signed": -0.0825784177593446,
+   "tau": 2.6012940110785308,
+   "alpha": 2.6120361328124995,
+   "third": 1.0888664210840207,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1335.0,
+   "n_tail_durations": 3198.0,
+   "size_decades": 1.141507838041493,
+   "dur_decades": 1.3117538610557542,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.004": {
+   "dcc": 0.3514008415324312,
+   "dcc_signed": -0.3514008415324312,
+   "tau": 2.7936419089963773,
+   "alpha": 2.6046020507812493,
+   "third": 1.2514411469037483,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1071.0,
+   "n_tail_durations": 3572.0,
+   "size_decades": 1.3328123682313435,
+   "dur_decades": 1.3117538610557542,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.010": {
+   "dcc": 0.2798168354373549,
+   "dcc_signed": -0.2798168354373549,
+   "tau": 2.6911836261759845,
+   "alpha": 2.6821289062499996,
+   "third": 1.2779252611225516,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1193.0,
+   "n_tail_durations": 2860.0,
+   "size_decades": 1.3042351355391926,
+   "dur_decades": 1.1903316981702914,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.015": {
+   "dcc": 0.1575642894053289,
+   "dcc_signed": -0.1575642894053289,
+   "tau": 2.7932172692871142,
+   "alpha": 2.7061889648437494,
+   "third": 1.1103503165565898,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1088.0,
+   "n_tail_durations": 2334.0,
+   "size_decades": 1.2795993548362885,
+   "dur_decades": 1.2671717284030137,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "08-2010-anest 20100301 095.028": {
+   "dcc": 0.2596853995096276,
+   "dcc_signed": -0.2596853995096276,
+   "tau": 2.7592445764301994,
+   "alpha": 2.5935791015624985,
+   "third": 1.1740142881018971,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1336.0,
+   "n_tail_durations": 3779.0,
+   "size_decades": 1.37549426535983,
+   "dur_decades": 1.3891660843645324,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.003": {
+   "dcc": 0.11539285277266587,
+   "dcc_signed": -0.11539285277266587,
+   "tau": 2.999999999999999,
+   "alpha": 2.85908203125,
+   "third": 1.0500699410462273,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1318.0,
+   "n_tail_durations": 3579.0,
+   "size_decades": 1.0219545758880504,
+   "dur_decades": 1.0969100130080565,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "09-2010-anest 20100301 135.008": {
+   "dcc": 0.11221161957829895,
+   "dcc_signed": -0.11221161957829895,
+   "tau": 2.999999999999999,
+   "alpha": 2.8819335937500004,
+   "third": 1.053392387574727,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1456.0,
+   "n_tail_durations": 4169.0,
+   "size_decades": 0.964835582936749,
+   "dur_decades": 1.0413926851582251,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.96 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "09-2010-anest 20100301 135.021": {
+   "dcc": 0.31148321530043527,
+   "dcc_signed": -0.31148321530043527,
+   "tau": 2.966166012916789,
+   "alpha": 2.6093994140624996,
+   "third": 1.132297860966809,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1635.0,
+   "n_tail_durations": 4057.0,
+   "size_decades": 1.0413926851582251,
+   "dur_decades": 1.146128035678238,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "09-2010-anest 20100301 135.026": {
+   "dcc": 0.23845597094779092,
+   "dcc_signed": -0.23845597094779092,
+   "tau": 2.999999999999999,
+   "alpha": 2.7406860351562496,
+   "third": 1.113658235714802,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1410.0,
+   "n_tail_durations": 3886.0,
+   "size_decades": 1.0884642296167315,
+   "dur_decades": 1.2671717284030137,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "10-2010-anest 20100305 130.005": {
+   "dcc": 0.33722647324496113,
+   "dcc_signed": -0.33722647324496113,
+   "tau": 2.8543859504703586,
+   "alpha": 2.715527343749999,
+   "third": 1.264917685203626,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 627.0,
+   "n_tail_durations": 1676.0,
+   "size_decades": 1.1064553309142868,
+   "dur_decades": 1.0413926851582251,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "10-2010-anest 20100305 130.010": {
+   "dcc": 0.03016583728734995,
+   "dcc_signed": 0.018717831070207636,
+   "tau": 2.999999999999999,
+   "alpha": 2.8213256835937495,
+   "third": 0.8893918731994326,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 525.0,
+   "n_tail_durations": 1979.0,
+   "size_decades": 0.6549960665157609,
+   "dur_decades": 0.9777236052888477,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.98 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.65 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "10-2010-anest 20100305 130.015": {
+   "dcc": 0.04796129608287364,
+   "dcc_signed": 0.04796129608287364,
+   "tau": 2.999999999999999,
+   "alpha": 2.911962890625,
+   "third": 0.9062686945217497,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 391.0,
+   "n_tail_durations": 1769.0,
+   "size_decades": 0.49805516155530544,
+   "dur_decades": 0.8750612633917001,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.88 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.50 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "10-2010-anest 20100305 130.028": {
+   "dcc": 0.11526226058727385,
+   "dcc_signed": -0.11526226058727385,
+   "tau": 2.662720360058752,
+   "alpha": 2.76251220703125,
+   "third": 1.17551929456766,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1108.0,
+   "n_tail_durations": 2669.0,
+   "size_decades": 1.026518132575005,
+   "dur_decades": 1.0791812460476249,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "13-2010-anest 20100322 132.003": {
+   "dcc": 0.047671972843844446,
+   "dcc_signed": -0.03265004785067305,
+   "tau": 2.999999999999999,
+   "alpha": 2.9795654296875,
+   "third": 1.0199615688883612,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1174.0,
+   "n_tail_durations": 3127.0,
+   "size_decades": 0.838149180058929,
+   "dur_decades": 0.9030899869919435,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.90 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.84 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "13-2010-anest 20100322 132.008": {
+   "dcc": 0.1427315593057944,
+   "dcc_signed": -0.1427315593057944,
+   "tau": 2.999999999999999,
+   "alpha": 2.9254760742187496,
+   "third": 1.1029140872381944,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1371.0,
+   "n_tail_durations": 3571.0,
+   "size_decades": 0.8496696030887403,
+   "dur_decades": 0.9542425094393249,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.95 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.85 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "13-2010-anest 20100322 132.013": {
+   "dcc": 0.1742299585398014,
+   "dcc_signed": -0.1742299585398014,
+   "tau": 2.999999999999999,
+   "alpha": 2.86146240234375,
+   "third": 1.101890260993068,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1461.0,
+   "n_tail_durations": 3334.0,
+   "size_decades": 0.8404778423775117,
+   "dur_decades": 0.8750612633917001,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.88 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.84 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "13-2010-anest 20100322 132.026": {
+   "dcc": 0.2395931590068307,
+   "dcc_signed": -0.2395931590068307,
+   "tau": 2.999999999999999,
+   "alpha": 2.7961303710937493,
+   "third": 1.1363445116313904,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1117.0,
+   "n_tail_durations": 3365.0,
+   "size_decades": 0.9768762011528622,
+   "dur_decades": 1.021189299069938,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.98 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "14-2010-anest 20100324 125.007": {
+   "dcc": 0.26068013056454375,
+   "dcc_signed": -0.26068013056454375,
+   "tau": 2.6907913355762245,
+   "alpha": 2.6353637695312493,
+   "third": 1.2305547857267431,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1310.0,
+   "n_tail_durations": 3188.0,
+   "size_decades": 1.3431532015695622,
+   "dur_decades": 1.3117538610557542,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.011": {
+   "dcc": 0.2679547913211278,
+   "dcc_signed": -0.2679547913211278,
+   "tau": 2.8209696358273293,
+   "alpha": 2.686889648437499,
+   "third": 1.1948932924926599,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1448.0,
+   "n_tail_durations": 3775.0,
+   "size_decades": 1.2199142498391566,
+   "dur_decades": 1.2430380486862944,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "14-2010-anest 20100324 132.016": {
+   "dcc": 0.2089841204412451,
+   "dcc_signed": -0.2089841204412451,
+   "tau": 2.963115451690866,
+   "alpha": 2.7587768554687497,
+   "third": 1.1020525227450575,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1000.0,
+   "n_tail_durations": 2443.0,
+   "size_decades": 0.9169410988891734,
+   "dur_decades": 0.9542425094393249,
+   "warnings": [
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.95 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.92 decades (< 1); a power law cannot be established over"
+   ]
+  },
+  "14-2010-anest 20100324 132.031": {
+   "dcc": 0.22781567623277088,
+   "dcc_signed": -0.22781567623277088,
+   "tau": 2.717184450647364,
+   "alpha": 2.6304199218749993,
+   "third": 1.1723127866103917,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1429.0,
+   "n_tail_durations": 3495.0,
+   "size_decades": 1.3343047906000267,
+   "dur_decades": 1.3222192947339193,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.003": {
+   "dcc": 0.16530909055993426,
+   "dcc_signed": -0.16530909055993426,
+   "tau": 2.999999999999999,
+   "alpha": 2.8965087890624996,
+   "third": 1.1216305002545726,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1286.0,
+   "n_tail_durations": 3292.0,
+   "size_decades": 0.9050959696895422,
+   "dur_decades": 0.9777236052888477,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.98 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.91 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "18-2010-anest 20100331 140.009": {
+   "dcc": 0.3316920666719007,
+   "dcc_signed": -0.3316920666719007,
+   "tau": 2.964727233677757,
+   "alpha": 2.7954345703124996,
+   "third": 1.24527878899569,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1384.0,
+   "n_tail_durations": 3469.0,
+   "size_decades": 1.0778387581721156,
+   "dur_decades": 1.021189299069938,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.014": {
+   "dcc": 0.18508196395207815,
+   "dcc_signed": -0.18508196395207815,
+   "tau": 2.5902391390755124,
+   "alpha": 2.579882812499999,
+   "third": 1.1780444868069406,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1398.0,
+   "n_tail_durations": 2871.0,
+   "size_decades": 1.294547868136061,
+   "dur_decades": 1.2430380486862944,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "18-2010-anest 20100331 140.027": {
+   "dcc": 0.25820600150010553,
+   "dcc_signed": -0.25820600150010553,
+   "tau": 2.9969944319912623,
+   "alpha": 2.8645751953124994,
+   "third": 1.200000478754587,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1104.0,
+   "n_tail_durations": 3187.0,
+   "size_decades": 1.0111160049054613,
+   "dur_decades": 1.021189299069938,
+   "warnings": [
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (2.997) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "20-2010-anest 20100414 131.004": {
+   "dcc": 0.36017335206646217,
+   "dcc_signed": -0.36017335206646217,
+   "tau": 2.999999999999999,
+   "alpha": 2.65689697265625,
+   "third": 1.1872094999529956,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 835.0,
+   "n_tail_durations": 3938.0,
+   "size_decades": 0.7939455175668756,
+   "dur_decades": 1.0,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.79 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "20-2010-anest 20100414 131.009": {
+   "dcc": 0.38581014945921566,
+   "dcc_signed": -0.38581014945921566,
+   "tau": 2.999999999999999,
+   "alpha": 2.590026855468749,
+   "third": 1.179698282154494,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1081.0,
+   "n_tail_durations": 4205.0,
+   "size_decades": 1.0280287236002434,
+   "dur_decades": 0.9777236052888477,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.98 decades (< 1); a power law cannot be established ",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "20-2010-anest 20100414 131.022": {
+   "dcc": 0.37409624833878513,
+   "dcc_signed": -0.37409624833878513,
+   "tau": 2.8552933178012045,
+   "alpha": 2.638256835937499,
+   "third": 1.2577564429538943,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1366.0,
+   "n_tail_durations": 3981.0,
+   "size_decades": 1.0949755132308567,
+   "dur_decades": 1.0969100130080565,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "20-2010-anest 20100414 131.027": {
+   "dcc": 0.38062600763082644,
+   "dcc_signed": -0.38062600763082644,
+   "tau": 2.999999999999999,
+   "alpha": 2.6289916992187496,
+   "third": 1.1990861789433973,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 971.0,
+   "n_tail_durations": 4186.0,
+   "size_decades": 1.0384582518191756,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "22-2010-anest 20100415 132.004": {
+   "dcc": 0.21580232455014164,
+   "dcc_signed": -0.21580232455014164,
+   "tau": 2.9901587364374773,
+   "alpha": 2.7399169921874993,
+   "third": 1.0941435221986828,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1127.0,
+   "n_tail_durations": 3013.0,
+   "size_decades": 0.9110589166632189,
+   "dur_decades": 1.021189299069938,
+   "warnings": [
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.91 decades (< 1); a power law cannot be established over"
+   ]
+  },
+  "22-2010-anest 20100415 132.009": {
+   "dcc": 0.2451838594739431,
+   "dcc_signed": -0.2451838594739431,
+   "tau": 2.999999999999999,
+   "alpha": 2.7367675781249994,
+   "third": 1.1237621774966526,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1236.0,
+   "n_tail_durations": 3325.0,
+   "size_decades": 1.042852499917268,
+   "dur_decades": 1.0413926851582251,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "22-2010-anest 20100415 132.014": {
+   "dcc": 0.17437005158363394,
+   "dcc_signed": -0.17437005158363394,
+   "tau": 2.999999999999999,
+   "alpha": 2.8363037109375,
+   "third": 1.0924415430905805,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1409.0,
+   "n_tail_durations": 3511.0,
+   "size_decades": 0.8825034562101661,
+   "dur_decades": 1.0,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.88 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "22-2010-anest 20100415 154.003": {
+   "dcc": 0.15287308044792813,
+   "dcc_signed": -0.15287308044792813,
+   "tau": 2.8159579887581843,
+   "alpha": 2.714208984374999,
+   "third": 1.0987276166143949,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1290.0,
+   "n_tail_durations": 3390.0,
+   "size_decades": 1.0936810428778578,
+   "dur_decades": 1.1903316981702914,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.003": {
+   "dcc": 0.25802718547273606,
+   "dcc_signed": -0.25802718547273606,
+   "tau": 2.999999999999999,
+   "alpha": 2.7373535156249993,
+   "third": 1.1280977297212371,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 970.0,
+   "n_tail_durations": 3095.0,
+   "size_decades": 1.147275445809085,
+   "dur_decades": 1.3117538610557542,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "23-2010-anest 20100420 094.008": {
+   "dcc": 0.15776022993699457,
+   "dcc_signed": -0.15776022993699457,
+   "tau": 2.999999999999999,
+   "alpha": 2.7851074218749994,
+   "third": 1.0520349104078714,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1027.0,
+   "n_tail_durations": 3310.0,
+   "size_decades": 0.9359921568670316,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.94 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "23-2010-anest 20100420 094.022": {
+   "dcc": 0.17865626881535907,
+   "dcc_signed": -0.17865626881535907,
+   "tau": 2.6460046227477703,
+   "alpha": 2.6229492187499988,
+   "third": 1.1630850371722805,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1156.0,
+   "n_tail_durations": 2979.0,
+   "size_decades": 1.3082085802911045,
+   "dur_decades": 1.380211241711606,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "23-2010-anest 20100420 094.027": {
+   "dcc": 0.3251012346590507,
+   "dcc_signed": -0.3251012346590507,
+   "tau": 2.829271976741667,
+   "alpha": 2.503161621093749,
+   "third": 1.1483886922551516,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1324.0,
+   "n_tail_durations": 3652.0,
+   "size_decades": 1.057186952341457,
+   "dur_decades": 1.0791812460476249,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.003": {
+   "dcc": 0.18343528891066374,
+   "dcc_signed": -0.18343528891066374,
+   "tau": 2.999999999999999,
+   "alpha": 2.9021850585937496,
+   "third": 1.134171738219887,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 533.0,
+   "n_tail_durations": 1763.0,
+   "size_decades": 0.8739876052876365,
+   "dur_decades": 1.0,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.87 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "24-2010-anest 20100420 134.010": {
+   "dcc": 0.19655580734845524,
+   "dcc_signed": -0.19655580734845524,
+   "tau": 2.999999999999999,
+   "alpha": 2.7968627929687493,
+   "third": 1.0904302777993076,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1119.0,
+   "n_tail_durations": 2938.0,
+   "size_decades": 0.932248215733157,
+   "dur_decades": 1.0791812460476249,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.93 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "24-2010-anest 20100420 134.015": {
+   "dcc": 0.303090954511277,
+   "dcc_signed": -0.303090954511277,
+   "tau": 2.8876311024619454,
+   "alpha": 2.605773925781249,
+   "third": 1.1576723953566357,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1110.0,
+   "n_tail_durations": 2746.0,
+   "size_decades": 1.159700842867512,
+   "dur_decades": 1.130333768495006,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "24-2010-anest 20100420 134.028": {
+   "dcc": 0.1758694755188438,
+   "dcc_signed": -0.1758694755188438,
+   "tau": 2.999999999999999,
+   "alpha": 2.8794433593749997,
+   "third": 1.1158908324345869,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1156.0,
+   "n_tail_durations": 3158.0,
+   "size_decades": 0.9560260621797421,
+   "dur_decades": 1.0606978403536116,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.96 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "25-2010-anest 20100422 133.003": {
+   "dcc": 0.3404305754823475,
+   "dcc_signed": -0.3404305754823475,
+   "tau": 2.702819775393143,
+   "alpha": 2.3777343749999984,
+   "third": 1.1485386360406284,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1180.0,
+   "n_tail_durations": 3734.0,
+   "size_decades": 1.3365338518591032,
+   "dur_decades": 1.4313637641589874,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.008": {
+   "dcc": 0.39642519266580695,
+   "dcc_signed": -0.39642519266580695,
+   "tau": 2.665155390390665,
+   "alpha": 2.2630573158014875,
+   "third": 1.1533411642332565,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1606.0,
+   "n_tail_durations": 4535.0,
+   "size_decades": 1.2480641324531316,
+   "dur_decades": 1.380211241711606,
+   "warnings": []
+  },
+  "25-2010-anest 20100422 133.021": {
+   "dcc": 0.22327740520031675,
+   "dcc_signed": -0.22327740520031675,
+   "tau": 2.7857672324510787,
+   "alpha": 2.638110351562499,
+   "third": 1.1422967983895496,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1074.0,
+   "n_tail_durations": 2729.0,
+   "size_decades": 1.122519262484887,
+   "dur_decades": 1.1760912590556813,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "25-2010-anest 20100422 133.026": {
+   "dcc": 0.4276143008853463,
+   "dcc_signed": -0.4276143008853463,
+   "tau": 2.7456036277918217,
+   "alpha": 2.395092773437498,
+   "third": 1.2249943689028548,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1114.0,
+   "n_tail_durations": 3767.0,
+   "size_decades": 1.0764921075368437,
+   "dur_decades": 1.2174839442139063,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.003": {
+   "dcc": 0.2559321561890888,
+   "dcc_signed": -0.2559321561890888,
+   "tau": 2.999999999999999,
+   "alpha": 2.7841918945312494,
+   "third": 1.1514597276361782,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1282.0,
+   "n_tail_durations": 3429.0,
+   "size_decades": 0.9852767431792936,
+   "dur_decades": 1.0,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.99 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "26-2010-anest 20100507 132.008": {
+   "dcc": 0.13407447657370997,
+   "dcc_signed": -0.13407447657370997,
+   "tau": 2.8660627619619654,
+   "alpha": 2.6931152343749996,
+   "third": 1.03904614635759,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1378.0,
+   "n_tail_durations": 3481.0,
+   "size_decades": 0.9227446749884136,
+   "dur_decades": 1.0413926851582251,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.92 decades (< 1); a power law cannot be established over"
+   ]
+  },
+  "26-2010-anest 20100507 132.013": {
+   "dcc": 0.20021990117920652,
+   "dcc_signed": -0.20021990117920652,
+   "tau": 2.874781609085048,
+   "alpha": 2.7555541992187496,
+   "third": 1.1364288295041294,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 941.0,
+   "n_tail_durations": 2505.0,
+   "size_decades": 1.0910804693473326,
+   "dur_decades": 1.0413926851582251,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "26-2010-anest 20100507 132.026": {
+   "dcc": 0.11895863856650946,
+   "dcc_signed": -0.11895863856650946,
+   "tau": 2.999999999999999,
+   "alpha": 2.8763305664062497,
+   "third": 1.054873608188709,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1165.0,
+   "n_tail_durations": 3402.0,
+   "size_decades": 0.7589679340113041,
+   "dur_decades": 0.8750612633917001,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Fitted parameters are very close to the edge of parameter ranges for distribution truncated_power_la",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.88 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.76 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "27-2010-anest 20100823 104.001": {
+   "dcc": 0.26485601569100914,
+   "dcc_signed": -0.26485601569100914,
+   "tau": 2.999999999999999,
+   "alpha": 2.8483154296874997,
+   "third": 1.1842978486579583,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 797.0,
+   "n_tail_durations": 2590.0,
+   "size_decades": 0.8404778423775117,
+   "dur_decades": 0.9777236052888477,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.98 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.84 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "27-2010-anest 20100823 104.010": {
+   "dcc": 0.3558314961920439,
+   "dcc_signed": -0.3558314961920439,
+   "tau": 2.7404940725588904,
+   "alpha": 2.364648481048981,
+   "third": 1.1377093349307763,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1416.0,
+   "n_tail_durations": 4073.0,
+   "size_decades": 1.2388820889151366,
+   "dur_decades": 1.290034611362518,
+   "warnings": []
+  },
+  "27-2010-anest 20100823 104.023": {
+   "dcc": 0.2016904287212361,
+   "dcc_signed": -0.2016904287212361,
+   "tau": 2.855201432136063,
+   "alpha": 2.663085937499999,
+   "third": 1.0981353692499507,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 610.0,
+   "n_tail_durations": 1574.0,
+   "size_decades": 0.9149892102916513,
+   "dur_decades": 1.0413926851582251,
+   "warnings": [
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.91 decades (< 1); a power law cannot be established over"
+   ]
+  },
+  "27-2010-anest 20100823 104.028": {
+   "dcc": 0.26114965360698483,
+   "dcc_signed": -0.26114965360698483,
+   "tau": 2.999999999999999,
+   "alpha": 2.709411621093749,
+   "third": 1.1149510847974606,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 946.0,
+   "n_tail_durations": 3191.0,
+   "size_decades": 0.9869375271607581,
+   "dur_decades": 1.130333768495006,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.99 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "28-2010-anest 20100824 092.004": {
+   "dcc": 0.21570513393066965,
+   "dcc_signed": -0.21570513393066965,
+   "tau": 2.945690321703407,
+   "alpha": 2.7170288085937493,
+   "third": 1.098682188515423,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 877.0,
+   "n_tail_durations": 2596.0,
+   "size_decades": 1.03698356625317,
+   "dur_decades": 1.2787536009528289,
+   "warnings": [
+    "Initial guess is not within the specified bounds"
+   ]
+  },
+  "28-2010-anest 20100824 092.011": {
+   "dcc": 0.06007092915203438,
+   "dcc_signed": -0.06007092915203438,
+   "tau": 2.999999999999999,
+   "alpha": 2.9741455078124996,
+   "third": 1.0446471844434169,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1154.0,
+   "n_tail_durations": 3398.0,
+   "size_decades": 0.8825034562101661,
+   "dur_decades": 1.021189299069938,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche sizes spans 0.88 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "28-2010-anest 20100824 092.016": {
+   "dcc": 0.14180165200762762,
+   "dcc_signed": -0.14180165200762762,
+   "tau": 2.999999999999999,
+   "alpha": 2.88123779296875,
+   "third": 1.0858551860010577,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1167.0,
+   "n_tail_durations": 3569.0,
+   "size_decades": 1.0585947152658473,
+   "dur_decades": 1.2304489213782739,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "28-2010-anest 20100824 092.029": {
+   "dcc": 0.2913591245755237,
+   "dcc_signed": -0.2913591245755237,
+   "tau": 2.999999999999999,
+   "alpha": 2.7385253906249996,
+   "third": 1.1606972600790746,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 934.0,
+   "n_tail_durations": 3272.0,
+   "size_decades": 1.1380101454560585,
+   "dur_decades": 1.1139433523068367,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "29-2010-anest 20100921 142.005": {
+   "dcc": 0.1725992680161077,
+   "dcc_signed": -0.1725992680161077,
+   "tau": 2.999999999999999,
+   "alpha": 2.8801757812499997,
+   "third": 1.1163290442572196,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1246.0,
+   "n_tail_durations": 3668.0,
+   "size_decades": 0.7329890916254498,
+   "dur_decades": 0.8129133566428556,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.81 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.73 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "29-2010-anest 20100921 142.010": {
+   "dcc": 0.08766130645065406,
+   "dcc_signed": -0.08766130645065406,
+   "tau": 2.999999999999999,
+   "alpha": 2.8980102539062496,
+   "third": 1.0299134304654747,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 899.0,
+   "n_tail_durations": 2663.0,
+   "size_decades": 0.7589679340113041,
+   "dur_decades": 0.9542425094393249,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.95 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.76 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "29-2010-anest 20100921 142.023": {
+   "dcc": 0.16440075944575028,
+   "dcc_signed": -0.16440075944575028,
+   "tau": 2.999999999999999,
+   "alpha": 2.85355224609375,
+   "third": 1.0937941745320325,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1343.0,
+   "n_tail_durations": 3789.0,
+   "size_decades": 0.8141489036551625,
+   "dur_decades": 0.9030899869919435,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.90 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.81 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  },
+  "29-2010-anest 20100921 142.028": {
+   "dcc": 0.17400221322994158,
+   "dcc_signed": -0.17400221322994158,
+   "tau": 2.999999999999999,
+   "alpha": 2.8467773437499995,
+   "third": 1.0962436799466704,
+   "n_avalanches": 3730.0,
+   "n_tail_sizes": 1223.0,
+   "n_tail_durations": 3574.0,
+   "size_decades": 0.8608923071974888,
+   "dur_decades": 0.9542425094393249,
+   "warnings": [
+    "Fitted parameters are very close to the edge of parameter ranges for distribution power_law; conside",
+    "Initial guess is not within the specified bounds",
+    "The fitted range of avalanche durations spans 0.95 decades (< 1); a power law cannot be established ",
+    "The fitted range of avalanche sizes spans 0.86 decades (< 1); a power law cannot be established over",
+    "The fitted size exponent tau (3.000) is at 3, the upper limit of the range searched by powerlaw: the"
+   ]
+  }
+ }
+}
